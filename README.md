@@ -1,0 +1,2 @@
+# study-pal
+Student AI 
